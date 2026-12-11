@@ -1,0 +1,1 @@
+"""Chat with Documents application."""
